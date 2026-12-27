@@ -568,4 +568,3 @@ footer{position:relative;align-items:center;min-height:72px;padding-right:72px;b
 .endorse figcaption{margin-top:10px;font-size:14.5px;line-height:1.45;color:var(--muted)}
 .endorse a{color:inherit;text-underline-offset:3px}
 @media (max-width:640px){.endorse blockquote{font-size:21px}}
-.endorse-close{margin:56px 0 0}
